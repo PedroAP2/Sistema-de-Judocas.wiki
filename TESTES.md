@@ -21,6 +21,24 @@ Esta sessão tem como objetivo documentar os testes de acordo com os requisitos 
 | Dados Insuficientes | Não | Não | Sim |
 | Pós-Condição | Confirmar filiação | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
+Objetivo: Validar o cadastro de um novo Aluno
+
+## Etapas do processo
+
+1. Acessar a função "Novo Aluno"
+2. Inserir os dados do Aluno nos campos apropriados
+3. Confirmar o cadastro clicando em "Cadastrar"
+
+## Teste de funcionalidade
+
+**Cenário: Cadastro com informações válidas**
+
+Descrição: Realizar o cadastro de um Aluno utilizando dados corretos e completos
+
+Resultado previsto:
+- Confirmação do sistema sobre a inclusão do Aluno
+- Atribuição e exibição do número de filiação do Aluno
+
 
 
 
