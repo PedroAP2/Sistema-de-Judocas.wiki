@@ -1,44 +1,232 @@
-## INTRODUÇÃO
-Esta sessão tem como objetivo documentar os testes de acordo com os requisitos e especificações do projeto
+# Relatório de testes
 
-### CASO DE USO - E1
+## Introdução
 
-## Tabela de Cenários
+Este documento apresenta o relatório de testes do Sistema de Judocas. O objetivo principal deste relatório é documentar os testes realizados no sistema, incluindo os casos de teste, resultados obtidos e possíveis problemas identificados.
 
-| Cenários | Fluxos |
-|----------|---------|
-| Cenário 1 | Fluxo principal |
-| Cenário 2 | Fluxo principal, Fluxo Alternativo 1 |
-| Cenário 3 | Fluxo principal, Fluxo Alternativo 2 |
+## Casos de Teste
 
-## Tabela de Decisão
+### CT001 - Verificação da adição de um Aluno
 
-| Critério | 1 | 2 | 3 |
-|----------|---|---|---|
-| Selecionar Cadastrar Aluno | Sim | Sim | Sim |
-| Dados Válidos | Sim | Não | Não |
-| Dados Inválidos | Não | Sim | Sim |
-| Dados Insuficientes | Não | Não | Sim |
-| Pós-Condição | Confirmar filiação | Informar dados inválidos | Informar dados obrigatórios insuficientes |
+**Objetivo:** Verificar se é possível adicionar um novo Aluno ao sistema
 
-Objetivo: Validar o cadastro de um novo Aluno
+**Procedimentos:**
+1. Selecione a opção "Novo Aluno"
+2. Preencha os campos com as informações do Aluno
+3. Selecione o botão "Cadastrar"
 
-## Etapas do processo
+**Tabela de Decisão:**
 
-1. Acessar a função "Novo Aluno"
-2. Inserir os dados do Aluno nos campos apropriados
-3. Confirmar o cadastro clicando em "Cadastrar"
+| Condições                   | R1 | R2 | R3 | R4 |
+|-----------------------------|----|----|----|----|
+| Todos os campos preenchidos | S  | S  | N  | N  |
+| Dados válidos               | S  | N  | S  | N  |
+| Ações                       |    |    |    |    |
+| Cadastrar aluno             | X  |    |    |    |
+| Exibir mensagem de erro     |    | X  | X  | X  |
 
-## Teste de funcionalidade
+**Testes:**
 
-**Cenário: Cadastro com informações válidas**
+#### Cenário de teste 1: Inserir dados válidos
 
-Descrição: Realizar o cadastro de um Aluno utilizando dados corretos e completos
+**Descrição:** Inserir dados válidos ao adicionar um Aluno
 
-Resultado previsto:
-- Confirmação do sistema sobre a inclusão do Aluno
-- Atribuição e exibição do número de filiação do Aluno
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
 
+#### Cenário de teste 2: Inserir dados inválidos
 
+**Descrição:** Inserir dados inválidos ao adicionar um Aluno
 
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
 
+#### Cenário de teste 3: Campos obrigatórios em branco
+
+**Descrição:** Tentar cadastrar um Aluno deixando campos obrigatórios em branco
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+### CT002 - Verificação da adição de um Professor
+
+**Objetivo:** Verificar se é possível adicionar um novo Professor ao sistema
+
+**Procedimentos:**
+1. Selecione a opção "Novo Professor"
+2. Preencha os campos com as informações do Professor
+3. Selecione o botão "Cadastrar"
+
+**Tabela de Decisão:**
+
+| Condições                   | R1 | R2 | R3 | R4 |
+|-----------------------------|----|----|----|----|
+| Todos os campos preenchidos | S  | S  | N  | N  |
+| Dados válidos               | S  | N  | S  | N  |
+| Ações                       |    |    |    |    |
+| Cadastrar professor         | X  |    |    |    |
+| Exibir mensagem de erro     |    | X  | X  | X  |
+
+**Testes:**
+
+#### Cenário de teste 1: Inserir dados válidos
+
+**Descrição:** Inserir dados válidos ao adicionar um Professor
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+#### Cenário de teste 2: Inserir dados inválidos
+
+**Descrição:** Inserir dados inválidos ao adicionar um Professor
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+#### Cenário de teste 3: Campos obrigatórios em branco
+
+**Descrição:** Tentar cadastrar um Professor deixando campos obrigatórios em branco
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+### CT003 - Verificação da adição de uma Entidade
+
+**Objetivo:** Verificar se é possível adicionar uma nova Entidade ao sistema
+
+**Procedimentos:**
+1. Selecione a opção "Nova Entidade"
+2. Preencha os campos com as informações da Entidade
+3. Selecione o botão "Cadastrar"
+
+**Tabela de Decisão:**
+
+| Condições                   | R1 | R2 | R3 | R4 |
+|-----------------------------|----|----|----|----|
+| Todos os campos preenchidos | S  | S  | N  | N  |
+| Dados válidos               | S  | N  | S  | N  |
+| Ações                       |    |    |    |    |
+| Cadastrar entidade          | X  |    |    |    |
+| Exibir mensagem de erro     |    | X  | X  | X  |
+
+**Testes:**
+
+#### Cenário de teste 1: Inserir dados válidos
+
+**Descrição:** Inserir dados válidos ao adicionar uma Entidade
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+#### Cenário de teste 2: Inserir dados inválidos
+
+**Descrição:** Inserir dados inválidos ao adicionar uma Entidade
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+#### Cenário de teste 3: Campos obrigatórios em branco
+
+**Descrição:** Tentar cadastrar uma Entidade deixando campos obrigatórios em branco
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+### CT004 - Verificação da adição de um Evento
+
+**Objetivo:** Verificar se é possível adicionar um novo Evento ao sistema
+
+**Procedimentos:**
+1. Selecione a opção "Novo Evento"
+2. Preencha os campos com as informações do Evento
+3. Selecione o botão "Cadastrar"
+
+**Tabela de Decisão:**
+
+| Condições                   | R1 | R2 | R3 | R4 |
+|-----------------------------|----|----|----|----|
+| Todos os campos preenchidos | S  | S  | N  | N  |
+| Dados válidos               | S  | N  | S  | N  |
+| Ações                       |    |    |    |    |
+| Cadastrar evento            | X  |    |    |    |
+| Exibir mensagem de erro     |    | X  | X  | X  |
+
+**Testes:**
+
+#### Cenário de teste 1: Inserir dados válidos
+
+**Descrição:** Inserir dados válidos ao adicionar um Evento
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+#### Cenário de teste 2: Inserir dados inválidos
+
+**Descrição:** Inserir dados inválidos ao adicionar um Evento
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+#### Cenário de teste 3: Campos obrigatórios em branco
+
+**Descrição:** Tentar cadastrar um Evento deixando campos obrigatórios em branco
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+### CT005 - Verificação da adição de um Exame
+
+**Objetivo:** Verificar se é possível adicionar um novo Exame ao sistema
+
+**Procedimentos:**
+1. Selecione a opção "Novo Exame"
+2. Preencha os campos com as informações do Exame
+3. Selecione o botão "Cadastrar"
+
+**Tabela de Decisão:**
+
+| Condições                   | R1 | R2 | R3 | R4 |
+|-----------------------------|----|----|----|----|
+| Todos os campos preenchidos | S  | S  | N  | N  |
+| Dados válidos               | S  | N  | S  | N  |
+| Ações                       |    |    |    |    |
+| Cadastrar exame             | X  |    |    |    |
+| Exibir mensagem de erro     |    | X  | X  | X  |
+
+**Testes:**
+
+#### Cenário de teste 1: Inserir dados válidos
+
+**Descrição:** Inserir dados válidos ao adicionar um Exame
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+#### Cenário de teste 2: Inserir dados inválidos
+
+**Descrição:** Inserir dados inválidos ao adicionar um Exame
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
+
+#### Cenário de teste 3: Campos obrigatórios em branco
+
+**Descrição:** Tentar cadastrar um Exame deixando campos obrigatórios em branco
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|---------------------|-------------------|
+|         |                     |                   |
