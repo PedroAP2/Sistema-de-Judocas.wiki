@@ -37,7 +37,8 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|Nome: Calebe<br>Registro CBJ: 123456|                   |                   |
+|Nome: Calebe<br>Registro CBJ: 123456<br>CPF: 123456789-10<br>E-mail: calebe@fei.edu.br<br>Data de nascimento: 01/12/2000<br>RG: 1234567891<br>Órgão expedidor: Luis Inacio Lula da Silva<br>Fone 1: 11910002000<br>Fone 2: 11930004000|Confirmar filiação|Filiação confirmada|
+
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/8206494e-8305-4d4b-8210-bf34274e5916)
 
