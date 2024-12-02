@@ -4,26 +4,30 @@
 
 Este documento apresenta o relatório de testes do Sistema de Judocas. O objetivo principal deste relatório é documentar os testes realizados no sistema, incluindo os casos de teste, resultados obtidos e possíveis problemas identificados.
 
+
 ## Casos de Teste
 
 ### E1 - Adicionar Aluno
 
-**Objetivo:** Verificar se é possível adicionar um novo Aluno ao sistema
+**Objetivo:** Verificação da adição de um Aluno
 
-**Procedimentos:**
-1. Selecione a opção "Novo Aluno"
-2. Preencha os campos com as informações do Aluno
-3. Selecione o botão "Cadastrar"
+**Tabela de Cenários:**
+
+| Cenários | | |
+|----------|---|---|
+| Cenário 1 | Fluxo principal | |
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1 |
+| Cenário 3 | Fluxo principal | Fluxo Alternativo 2 |
 
 **Tabela de Decisão:**
 
-| Condições                   | R1 | R2 | R3 | R4 |
-|-----------------------------|----|----|----|----|
-| Todos os campos preenchidos | S  | S  | N  | N  |
-| Dados válidos               | S  | N  | S  | N  |
-| Ações                       |    |    |    |    |
-| Cadastrar aluno             | X  |    |    |    |
-| Exibir mensagem de erro     |    | X  | X  | X  |
+| Id Cenário | 1 | 2 | 3 |
+|------------|---|---|---|
+| Selecionar Cadastrar Aluno | Sim | Sim | Sim |
+| Dados Válidos | Sim | Não | Não |
+| Dados Inválidos | Não | Sim | Sim |
+| Dados Insuficientes | Não | Não | Sim |
+| Pós-Condição | Confirmar filiação | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
 **Testes:**
 
@@ -32,43 +36,98 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 **Descrição:** Inserir dados válidos ao adicionar um Aluno
 
 | Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+|---------|-------------------|-------------------|
+|         |                   |                   |
 
 #### Cenário de teste 2: Inserir dados inválidos
 
 **Descrição:** Inserir dados inválidos ao adicionar um Aluno
 
 | Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+|---------|-------------------|-------------------|
+|         |                   |                   |
 
-#### Cenário de teste 3: Campos obrigatórios em branco
+### E2 - Buscar Aluno
 
-**Descrição:** Tentar cadastrar um Aluno deixando campos obrigatórios em branco
+**Objetivo:** Verificação da busca de um Aluno
 
-| Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+**Tabela de Cenários:**
 
-### CT002 - Verificação da adição de um Professor
-
-**Objetivo:** Verificar se é possível adicionar um novo Professor ao sistema
-
-**Procedimentos:**
-1. Selecione a opção "Novo Professor"
-2. Preencha os campos com as informações do Professor
-3. Selecione o botão "Cadastrar"
+| Cenários | | |
+|----------|---|---|
+| Cenário 1 | Fluxo principal | |
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1 |
 
 **Tabela de Decisão:**
 
-| Condições                   | R1 | R2 | R3 | R4 |
-|-----------------------------|----|----|----|----|
-| Todos os campos preenchidos | S  | S  | N  | N  |
-| Dados válidos               | S  | N  | S  | N  |
-| Ações                       |    |    |    |    |
-| Cadastrar professor         | X  |    |    |    |
-| Exibir mensagem de erro     |    | X  | X  | X  |
+| Id Cenário | 1 | 2 |
+|------------|---|---|
+| Selecionar Buscar Aluno | Sim | Sim |
+| Dados de Busca Válidos | Sim | Não |
+| Aluno Encontrado | Sim | Não |
+| Pós-Condição | Exibir dados do aluno | Informar que nenhum aluno foi encontrado |
+
+### E3 - Atualizar Aluno
+
+**Objetivo:** Verificação da atualização de um Aluno
+
+**Tabela de Cenários:**
+
+| Cenários | | |
+|----------|---|---|
+| Cenário 1 | Fluxo principal | |
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1 |
+| Cenário 3 | Fluxo principal | Fluxo Alternativo 2 |
+
+**Tabela de Decisão:**
+
+| Id Cenário | 1 | 2 | 3 |
+|------------|---|---|---|
+| Selecionar Atualizar Aluno | Sim | Sim | Sim |
+| Dados Válidos | Sim | Não | Não |
+| Dados Inválidos | Não | Sim | Sim |
+| Dados Insuficientes | Não | Não | Sim |
+| Pós-Condição | Confirmar atualização | Informar dados inválidos | Informar dados obrigatórios insuficientes |
+
+**Testes:**
+
+#### Cenário de teste 1: Atualizar com dados válidos
+
+**Descrição:** Atualizar dados de um aluno com informações válidas
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|         |                   |                   |
+
+#### Cenário de teste 2: Atualizar com dados inválidos
+
+**Descrição:** Atualizar dados de um aluno com informações inválidas
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|         |                   |                   |
+
+### E4 - Adicionar Professor
+
+**Objetivo:** Verificação da adição de um Professor
+
+**Tabela de Cenários:**
+
+| Cenários | | |
+|----------|---|---|
+| Cenário 1 | Fluxo principal | |
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1 |
+| Cenário 3 | Fluxo principal | Fluxo Alternativo 2 |
+
+**Tabela de Decisão:**
+
+| Id Cenário | 1 | 2 | 3 |
+|------------|---|---|---|
+| Selecionar Cadastrar Professor | Sim | Sim | Sim |
+| Dados Válidos | Sim | Não | Não |
+| Dados Inválidos | Não | Sim | Sim |
+| Dados Insuficientes | Não | Não | Sim |
+| Pós-Condição | Confirmar registro | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
 **Testes:**
 
@@ -77,43 +136,116 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 **Descrição:** Inserir dados válidos ao adicionar um Professor
 
 | Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+|---------|-------------------|-------------------|
+|         |                   |                   |
 
 #### Cenário de teste 2: Inserir dados inválidos
 
 **Descrição:** Inserir dados inválidos ao adicionar um Professor
 
 | Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+|---------|-------------------|-------------------|
+|         |                   |                   |
 
-#### Cenário de teste 3: Campos obrigatórios em branco
+### E5 - Buscar Professor
 
-**Descrição:** Tentar cadastrar um Professor deixando campos obrigatórios em branco
+**Objetivo:** Verificação da busca de um Professor
 
-| Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+**Tabela de Cenários:**
 
-### CT003 - Verificação da adição de uma Entidade
-
-**Objetivo:** Verificar se é possível adicionar uma nova Entidade ao sistema
-
-**Procedimentos:**
-1. Selecione a opção "Nova Entidade"
-2. Preencha os campos com as informações da Entidade
-3. Selecione o botão "Cadastrar"
+| Cenários | | |
+|----------|---|---|
+| Cenário 1 | Fluxo principal | |
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1 |
 
 **Tabela de Decisão:**
 
-| Condições                   | R1 | R2 | R3 | R4 |
-|-----------------------------|----|----|----|----|
-| Todos os campos preenchidos | S  | S  | N  | N  |
-| Dados válidos               | S  | N  | S  | N  |
-| Ações                       |    |    |    |    |
-| Cadastrar entidade          | X  |    |    |    |
-| Exibir mensagem de erro     |    | X  | X  | X  |
+| Id Cenário | 1 | 2 |
+|------------|---|---|
+| Selecionar Buscar Professor | Sim | Sim |
+| Dados de Busca Válidos | Sim | Não |
+| Professor Encontrado | Sim | Não |
+| Pós-Condição | Exibir dados do professor | Informar professor não encontrado |
+
+**Testes:**
+
+#### Cenário de teste 1: Buscar professor existente
+
+**Descrição:** Buscar um professor que existe no sistema
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|         |                   |                   |
+
+#### Cenário de teste 2: Buscar professor inexistente
+
+**Descrição:** Buscar um professor que não existe no sistema
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|         |                   |                   |
+
+### E6 - Atualizar Professor
+
+**Objetivo:** Verificação da atualização de um Professor
+
+**Tabela de Cenários:**
+
+| Cenários | | |
+|----------|---|---|
+| Cenário 1 | Fluxo principal | |
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1 |
+| Cenário 3 | Fluxo principal | Fluxo Alternativo 2 |
+
+**Tabela de Decisão:**
+
+| Id Cenário | 1 | 2 | 3 |
+|------------|---|---|---|
+| Selecionar Atualizar Professor | Sim | Sim | Sim |
+| Dados Válidos | Sim | Não | Não |
+| Dados Inválidos | Não | Sim | Sim |
+| Dados Insuficientes | Não | Não | Sim |
+| Pós-Condição | Confirmar atualização | Informar dados inválidos | Informar dados obrigatórios insuficientes |
+
+**Testes:**
+
+#### Cenário de teste 1: Atualizar com dados válidos
+
+**Descrição:** Atualizar dados de um professor com informações válidas
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|         |                   |                   |
+
+#### Cenário de teste 2: Atualizar com dados inválidos
+
+**Descrição:** Atualizar dados de um professor com informações inválidas
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|         |                   |                   |
+
+### E7 - Adicionar Entidade
+
+**Objetivo:** Verificação da adição de uma Entidade
+
+**Tabela de Cenários:**
+
+| Cenários | | |
+|----------|---|---|
+| Cenário 1 | Fluxo principal | |
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1 |
+| Cenário 3 | Fluxo principal | Fluxo Alternativo 2 |
+
+**Tabela de Decisão:**
+
+| Id Cenário | 1 | 2 | 3 |
+|------------|---|---|---|
+| Selecionar Cadastrar Entidade | Sim | Sim | Sim |
+| Dados Válidos | Sim | Não | Não |
+| Dados Inválidos | Não | Sim | Sim |
+| Dados Insuficientes | Não | Não | Sim |
+| Pós-Condição | Confirmar registro | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
 **Testes:**
 
@@ -122,111 +254,92 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 **Descrição:** Inserir dados válidos ao adicionar uma Entidade
 
 | Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+|---------|-------------------|-------------------|
+|         |                   |                   |
 
 #### Cenário de teste 2: Inserir dados inválidos
 
 **Descrição:** Inserir dados inválidos ao adicionar uma Entidade
 
 | Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+|---------|-------------------|-------------------|
+|         |                   |                   |
 
-#### Cenário de teste 3: Campos obrigatórios em branco
+### E8 - Buscar Entidade
 
-**Descrição:** Tentar cadastrar uma Entidade deixando campos obrigatórios em branco
+**Objetivo:** Verificação da busca de uma Entidade
 
-| Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+**Tabela de Cenários:**
 
-### CT004 - Verificação da adição de um Evento
-
-**Objetivo:** Verificar se é possível adicionar um novo Evento ao sistema
-
-**Procedimentos:**
-1. Selecione a opção "Novo Evento"
-2. Preencha os campos com as informações do Evento
-3. Selecione o botão "Cadastrar"
+| Cenários | | |
+|----------|---|---|
+| Cenário 1 | Fluxo principal | |
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1 |
 
 **Tabela de Decisão:**
 
-| Condições                   | R1 | R2 | R3 | R4 |
-|-----------------------------|----|----|----|----|
-| Todos os campos preenchidos | S  | S  | N  | N  |
-| Dados válidos               | S  | N  | S  | N  |
-| Ações                       |    |    |    |    |
-| Cadastrar evento            | X  |    |    |    |
-| Exibir mensagem de erro     |    | X  | X  | X  |
+| Id Cenário | 1 | 2 |
+|------------|---|---|
+| Selecionar Buscar Entidade | Sim | Sim |
+| Dados de Busca Válidos | Sim | Não |
+| Entidade Encontrada | Sim | Não |
+| Pós-Condição | Exibir dados da entidade | Informar entidade não encontrada |
 
 **Testes:**
 
-#### Cenário de teste 1: Inserir dados válidos
+#### Cenário de teste 1: Buscar entidade existente
 
-**Descrição:** Inserir dados válidos ao adicionar um Evento
-
-| Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
-
-#### Cenário de teste 2: Inserir dados inválidos
-
-**Descrição:** Inserir dados inválidos ao adicionar um Evento
+**Descrição:** Buscar uma entidade que existe no sistema
 
 | Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+|---------|-------------------|-------------------|
+|         |                   |                   |
 
-#### Cenário de teste 3: Campos obrigatórios em branco
+#### Cenário de teste 2: Buscar entidade inexistente
 
-**Descrição:** Tentar cadastrar um Evento deixando campos obrigatórios em branco
+**Descrição:** Buscar uma entidade que não existe no sistema
 
 | Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+|---------|-------------------|-------------------|
+|         |                   |                   |
 
-### CT005 - Verificação da adição de um Exame
+### E9 - Atualizar Entidade
 
-**Objetivo:** Verificar se é possível adicionar um novo Exame ao sistema
+**Objetivo:** Verificação da atualização de uma Entidade
 
-**Procedimentos:**
-1. Selecione a opção "Novo Exame"
-2. Preencha os campos com as informações do Exame
-3. Selecione o botão "Cadastrar"
+**Tabela de Cenários:**
+
+| Cenários | | |
+|----------|---|---|
+| Cenário 1 | Fluxo principal | |
+| Cenário 2 | Fluxo principal | Fluxo Alternativo 1 |
+| Cenário 3 | Fluxo principal | Fluxo Alternativo 2 |
 
 **Tabela de Decisão:**
 
-| Condições                   | R1 | R2 | R3 | R4 |
-|-----------------------------|----|----|----|----|
-| Todos os campos preenchidos | S  | S  | N  | N  |
-| Dados válidos               | S  | N  | S  | N  |
-| Ações                       |    |    |    |    |
-| Cadastrar exame             | X  |    |    |    |
-| Exibir mensagem de erro     |    | X  | X  | X  |
+| Id Cenário | 1 | 2 | 3 |
+|------------|---|---|---|
+| Selecionar Atualizar Entidade | Sim | Sim | Sim |
+| Dados Válidos | Sim | Não | Não |
+| Dados Inválidos | Não | Sim | Sim |
+| Dados Insuficientes | Não | Não | Sim |
+| Pós-Condição | Confirmar atualização | Informar dados inválidos | Informar dados obrigatórios insuficientes |
 
 **Testes:**
 
-#### Cenário de teste 1: Inserir dados válidos
+#### Cenário de teste 1: Atualizar com dados válidos
 
-**Descrição:** Inserir dados válidos ao adicionar um Exame
-
-| Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
-
-#### Cenário de teste 2: Inserir dados inválidos
-
-**Descrição:** Inserir dados inválidos ao adicionar um Exame
+**Descrição:** Atualizar dados de uma entidade com informações válidas
 
 | Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+|---------|-------------------|-------------------|
+|         |                   |                   |
 
-#### Cenário de teste 3: Campos obrigatórios em branco
+#### Cenário de teste 2: Atualizar com dados inválidos
 
-**Descrição:** Tentar cadastrar um Exame deixando campos obrigatórios em branco
+**Descrição:** Atualizar dados de uma entidade com informações inválidas
 
 | Entrada | Resultado Esperado | Resultado Obtido |
-|---------|---------------------|-------------------|
-|         |                     |                   |
+|---------|-------------------|-------------------|
+|         |                   |                   |
+
