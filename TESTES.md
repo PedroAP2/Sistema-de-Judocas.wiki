@@ -103,7 +103,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|Nome: pedro|Lista de alunos vazia sem nenhum tipo de mensagem de aviso|Informar que nenhum aluno foi encontrado|
+|Nome: pedro|Informar que nenhum aluno foi encontrado|Lista de alunos vazia sem nenhum tipo de mensagem de aviso|
 
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/88bd15b1-5288-4432-950d-f5f0832cd6b0)
@@ -138,7 +138,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Nome: Calebe de Paula<br>E-mail: calebe_professor@fei.edu.br|Confirmar atualização|Atualização confirmada|
 
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/c4b7afd7-e20b-45f5-823c-04fbeca67f1d)
@@ -149,7 +149,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|E-mail: 123<br>Data de nascimento: 01/12/3000<br>RG: bla|Informar dados inválidos|Atualização confirmada|
 
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/ed5dfedc-5a0e-4e91-968a-1302cd6ed874)
@@ -160,7 +160,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|Nome: Joana<br>Registro CBJ: 1344565<br>CPF: <br>E-mail: <br>Data de nascimento: <br>RG: <br>Órgão expedidor: <br>Fone 1: 11974747474<br>Fone 2: <br>Rua: <br>Número: <br>Bairro: Bairro da Joana<br>Cidade: <br>Estado: <br>CEP: CEP da Joana|Informar dados obrigatórios insuficientes|Filiação confirmada|
+|Registro CBJ: <br>CPF: <br>E-mail: <br>RG: <br>Órgão expedidor: <br>Fone 1: <br>Fone 2: <br>|Informar dados obrigatórios insuficientes|Atualização confirmada|
 
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/88b44426-7e6c-4a79-bad5-3260af57f683)
