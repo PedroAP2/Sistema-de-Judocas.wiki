@@ -6,7 +6,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 ## Casos de Teste
 
-### CT001 - Verificação da adição de um Aluno
+### E1 - Adicionar Aluno
 
 **Objetivo:** Verificar se é possível adicionar um novo Aluno ao sistema
 
