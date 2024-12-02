@@ -37,7 +37,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|Nome: Calebe<br>Registro CBJ: 123456<br>CPF: 123456789-10<br>E-mail: calebe@fei.edu.br<br>Data de nascimento: 01/12/2000<br>RG: 1234567891<br>Órgão expedidor: Luis Inacio Lula da Silva<br>Fone 1: 11910002000<br>Fone 2: 11930004000|Confirmar filiação|Filiação confirmada|
+|Nome: Calebe<br>Registro CBJ: 123456<br>CPF: 123456789-10<br>E-mail: calebe@fei.edu.br<br>Data de nascimento: 01/12/2000<br>RG: 1234567891<br>Órgão expedidor: Luis Inacio Lula da Silva<br>Fone 1: 11910002000<br>Fone 2: 11930004000<br>Rua: Avenida Castelo Branco<br>Número: 1000<br>Bairro: Alves Dias<br>Cidade: São Bernardo do Campo<br>Estado: São Paulo<br>CEP: 09800500|Confirmar filiação|Filiação confirmada|
 
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/8206494e-8305-4d4b-8210-bf34274e5916)
@@ -48,7 +48,19 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
+|Nome: Calebe<br>Registro CBJ: 123456<br>CPF: 123456789-10<br>E-mail: calebe@fei.edu.br<br>Data de nascimento: 01/12/2000<br>RG: 1234567891<br>Órgão expedidor: Luis Inacio Lula da Silva<br>Fone 1: 11910002000<br>Fone 2: 11930004000<br>Rua: Avenida Castelo Branco<br>Número: 1000<br>Bairro: Alves Dias<br>Cidade: São Bernardo do Campo<br>Estado: São Paulo<br>CEP: 09800500|                   |                   |
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/76c13115-b1f2-448c-83af-6e9d5aff2103)
+
+#### Cenário de teste 3: Inserir dados insuficientes
+
+**Descrição:** Inserir dados insuficientes ao adicionar um Aluno
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
 |         |                   |                   |
+
 
 ### E2 - Buscar Aluno
 
