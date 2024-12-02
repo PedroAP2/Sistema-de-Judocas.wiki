@@ -59,7 +59,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|Nome: Cleber<br>Registro CBJ: 000000<br>CPF: abc<br>E-mail: clebermaster@@@<br>Data de nascimento: 02/12/2077<br>RG: 01<br>Órgão expedidor: _Bolsonaro_<br>Fone 1: bla<br>Fone 2: blu<br>Rua: Rua do cleber<br>Número: numero do cleber<br>Bairro: bairro do cleber<br>Cidade: cidade do cleber<br>Estado: 123<br>CEP: cep do cleber!|Informar dados obrigatórios insuficientes|Filiação confirmada|
+|Nome: Joana<br>Registro CBJ: 1344565<br>CPF: <br>E-mail: <br>Data de nascimento: <br>RG: <br>Órgão expedidor: <br>Fone 1: 11974747474<br>Fone 2: <br>Rua: <br>Número: <br>Bairro: Bairro da Joana<br>Cidade: <br>Estado: <br>CEP: CEP da Joana|Informar dados obrigatórios insuficientes|Filiação confirmada|
 
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/b5409e72-3c23-487f-a93e-c44d743b3c3e)
