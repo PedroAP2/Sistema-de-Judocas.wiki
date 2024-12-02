@@ -64,7 +64,6 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/b5409e72-3c23-487f-a93e-c44d743b3c3e)
 
-
 ### E2 - Buscar Aluno
 
 **Objetivo:** Verificação da busca de um Aluno
@@ -84,6 +83,30 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 | Dados de Busca Válidos | Sim | Não |
 | Aluno Encontrado | Sim | Não |
 | Pós-Condição | Exibir dados do aluno | Informar que nenhum aluno foi encontrado |
+
+**Testes:**
+
+#### Cenário de teste 1: Inserir dados de busca válidos
+
+**Descrição:** Inserir dados válidos ao buscar um Aluno
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|Nome: Calebe|Exibir dados do aluno|Exibir dados do aluno|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/6bdc7c6a-747d-46ef-9d6e-c132a5741181)
+
+#### Cenário de teste 2: Inserir dados de busca inválidos
+
+**Descrição:** Inserir dados inválidos ao buscar um Aluno
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|Nome: pedro|Lista de alunos vazia sem nenhum tipo de mensagem de aviso|Informar que nenhum aluno foi encontrado|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/88bd15b1-5288-4432-950d-f5f0832cd6b0)
 
 ### E3 - Atualizar Aluno
 
