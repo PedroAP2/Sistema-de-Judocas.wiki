@@ -37,7 +37,9 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Nome: Calebe\**Registro CBJ: 123456|                   |                   |
+**Evidência:**
+![image](https://github.com/user-attachments/assets/8206494e-8305-4d4b-8210-bf34274e5916)
 
 #### Cenário de teste 2: Inserir dados inválidos
 
