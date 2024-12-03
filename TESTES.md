@@ -197,6 +197,9 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 |---------|-------------------|-------------------|
 |         |                   |                   |
 
+**Evidência:**
+![image](https://github.com/user-attachments/assets/b2abcc00-c8c3-496a-838b-d180dd155fcd)
+
 #### Cenário de teste 2: Inserir dados inválidos
 
 **Descrição:** Inserir dados inválidos ao adicionar um Professor
@@ -204,6 +207,20 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
 |         |                   |                   |
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/e2e32982-c440-4379-a669-b0cb1bd67acb)
+
+#### Cenário de teste 3: Inserir dados insuficientes ao adicionar um Professor
+
+**Descrição:** Inserir dados insuficientes ao adicionar um Aluno
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|Nome: Joana<br>Registro CBJ: 1344565<br>CPF: <br>E-mail: <br>Data de nascimento: <br>RG: <br>Órgão expedidor: <br>Fone 1: 11974747474<br>Fone 2: <br>Rua: <br>Número: <br>Bairro: Bairro da Joana<br>Cidade: <br>Estado: <br>CEP: CEP da Joana|Informar dados obrigatórios insuficientes|Filiação confirmada|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/9bd475d2-f061-499e-95e4-8298681c475a)
 
 ### E5 - Buscar Professor
 
