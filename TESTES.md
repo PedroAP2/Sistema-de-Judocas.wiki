@@ -195,7 +195,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Nome: Plinio<br>Registro CBJ: 1234567<br>CPF: 999999999<br>E-mail: plinio@plinio.com<br>Data de nascimento: 01/12/1990<br>RG: 987654321<br>Órgão expedidor: plinio enterprises<br>Fone 1: 11950504040<br>Fone 2: 11960607070<br>Rua: Rua do plinio<br>Número: 132<br>Bairro: bairro do plinio<br>Cidade: cidade do plinio<br>Estado: SP<br>CEP: 01123655|Confirmar registro|Registro confirmado               |
 
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/b2abcc00-c8c3-496a-838b-d180dd155fcd)
@@ -206,7 +206,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Nome: 123<br>Registro CBJ: blaster<br>CPF: aaaaaaaaaaaaaaaaa<br>E-mail: 123master<br>Data de nascimento: 2322<br>RG: aaaaa<br>Órgão expedidor: ccccc<br>Fone 1: bbbbb<br>Fone 2: dddd<br>Rua: 1<br>Número: numero<br>Bairro: 2<br>Cidade: 3<br>Estado: 4<br>CEP: cep|Informar dados inválidos|Registro confirmado|
 
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/e2e32982-c440-4379-a669-b0cb1bd67acb)
@@ -217,7 +217,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|Nome: Joana<br>Registro CBJ: 1344565<br>CPF: <br>E-mail: <br>Data de nascimento: <br>RG: <br>Órgão expedidor: <br>Fone 1: 11974747474<br>Fone 2: <br>Rua: <br>Número: <br>Bairro: Bairro da Joana<br>Cidade: <br>Estado: <br>CEP: CEP da Joana|Informar dados obrigatórios insuficientes|Filiação confirmada|
+|Nome: pringles<br>Registro CBJ: <br>CPF: <br>E-mail: <br>Data de nascimento: <br>RG: <br>Órgão expedidor: <br>Fone 1: <br>Fone 2: <br>Rua: <br>Número: <br>Bairro: <br>Cidade: <br>Estado: <br>CEP: |Informar dados obrigatórios insuficientes|Registro confirmado|
 
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/9bd475d2-f061-499e-95e4-8298681c475a)
@@ -250,7 +250,10 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Nome: pringles|Exibir dados do aluno|Exibir dados do aluno|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/d15c65b3-6a7b-450c-82a8-f7f777635323)
 
 #### Cenário de teste 2: Buscar professor inexistente
 
@@ -258,7 +261,10 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Nome: leila|Informar professor não encontrado|Lista de professores vazia sem nenhum tipo de mensagem de aviso|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/81514d48-36cf-4d26-ae6c-e774b0c136af)
 
 ### E6 - Atualizar Professor
 
