@@ -353,7 +353,10 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Entidade: Augustus suco de braço ltda<br>CNPJ: 123456789<br>Telefone 1: 11910009000<br>Telefone 2: 11888888888<br>Rua: fei<br>Número: 123<br>Bairro: campus<br>Cidade: sao bernardo<br>Estado: sp<br>CEP: 1234567|Confirmar registro|Registro confirmado|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/7fe50089-4cca-4670-bcf8-fd9b1b69b2ab)
 
 #### Cenário de teste 2: Inserir dados inválidos
 
@@ -361,7 +364,21 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Entidade: 1<br>CNPJ: blebs<br>Telefone 1: blobs<br>Telefone 2: blabls<br>Rua: 1<br>Número: a<br>Bairro: 1<br>Cidade: 1<br>Estado: 1<br>CEP: a|Informar dados inválidos|Registro confirmado|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/2e75d5f3-a6ba-4a4e-927d-70e637210acc)
+
+#### Cenário de teste 3: Inserir dados insuficientes
+
+**Descrição:** Inserir dados insuficientes ao adicionar um Aluno
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|Entidade: <br>CNPJ: <br>Telefone 1: <br>Telefone 2: <br>Rua: <br>Número: <br>Bairro: <br>Cidade: <br>Estado: <br>CEP: |Informar dados obrigatórios insuficientes|Registro confirmado|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/da460119-fc10-45a2-9129-646aa6973673)
 
 ### E8 - Buscar Entidade
 
