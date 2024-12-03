@@ -40,6 +40,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 |Nome: Calebe<br>Registro CBJ: 123456<br>CPF: 123456789-10<br>E-mail: calebe@fei.edu.br<br>Data de nascimento: 01/12/2000<br>RG: 1234567891<br>Órgão expedidor: Luis Inacio Lula da Silva<br>Fone 1: 11910002000<br>Fone 2: 11930004000<br>Rua: Avenida Castelo Branco<br>Número: 1000<br>Bairro: Alves Dias<br>Cidade: São Bernardo do Campo<br>Estado: São Paulo<br>CEP: 09800500|Confirmar filiação|Filiação confirmada|
 
 **Evidência:**
+
 ![image](https://github.com/user-attachments/assets/8206494e-8305-4d4b-8210-bf34274e5916)
 
 #### Cenário de teste 2: Inserir dados inválidos
@@ -51,6 +52,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 |Nome: Cleber<br>Registro CBJ: 000000<br>CPF: abc<br>E-mail: clebermaster@@@<br>Data de nascimento: 02/12/2077<br>RG: 01<br>Órgão expedidor: _Bolsonaro_<br>Fone 1: bla<br>Fone 2: blu<br>Rua: Rua do cleber<br>Número: numero do cleber<br>Bairro: bairro do cleber<br>Cidade: cidade do cleber<br>Estado: 123<br>CEP: cep do cleber!|Informar dados inválidos|Filiação confirmada|
 
 **Evidência:**
+
 ![image](https://github.com/user-attachments/assets/76c13115-b1f2-448c-83af-6e9d5aff2103)
 
 #### Cenário de teste 3: Inserir dados insuficientes
@@ -62,6 +64,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 |Nome: Joana<br>Registro CBJ: 1344565<br>CPF: <br>E-mail: <br>Data de nascimento: <br>RG: <br>Órgão expedidor: <br>Fone 1: 11974747474<br>Fone 2: <br>Rua: <br>Número: <br>Bairro: Bairro da Joana<br>Cidade: <br>Estado: <br>CEP: CEP da Joana|Informar dados obrigatórios insuficientes|Filiação confirmada|
 
 **Evidência:**
+
 ![image](https://github.com/user-attachments/assets/b5409e72-3c23-487f-a93e-c44d743b3c3e)
 
 ### E2 - Buscar Aluno
