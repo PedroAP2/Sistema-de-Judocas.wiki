@@ -296,7 +296,10 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|E-mail :plinio@plinio.com.br<br>Estado: SC|Confirmar atualização|Atualização confirmada|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/df4cabfb-9609-48c2-88b2-ca8d44831fe1)
 
 #### Cenário de teste 2: Atualizar com dados inválidos
 
@@ -304,7 +307,21 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|E-mail: 111111111111<br>Data de nascimento: 01/12/1900<br>Órgão expedidor: 1<br>Fone 1: bleble<br>Fone 2: blabla<br>Número: numero do plinio|Informar dados inválidos|Atualização confirmada|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/f5e187f5-5afb-43f0-9753-34c051f13044)
+
+#### Cenário de teste 3: Atualizar com dados insuficientes
+
+**Descrição:** Atualizar dados de um professor com informações insuficientes
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|Registro CBJ: <br>CPF: <br>E-mail: <br>Data de nascimento: <br>RG: <br>Órgão expedidor: <br>Fone 1: <br>Fone 2: |Informar dados obrigatórios insuficientes|Atualização confirmada|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/0e5dc313-e2be-4879-95e6-b4f720ab35bd)
 
 ### E7 - Adicionar Entidade
 
