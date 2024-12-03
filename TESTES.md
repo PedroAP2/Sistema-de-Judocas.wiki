@@ -250,7 +250,7 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|Nome: pringles|Exibir dados do aluno|Exibir dados do aluno|
+|Nome: pringles|Exibir dados do professor|Exibir dados do professor|
 
 **Evidência:**
 ![image](https://github.com/user-attachments/assets/d15c65b3-6a7b-450c-82a8-f7f777635323)
@@ -408,7 +408,10 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Nome: Augustus suco de braço ltda|Exibir dados da entidade|Exibir dados da entidade|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/b35e882a-b8ed-4fe3-b8f7-831d2aef86b8)
 
 #### Cenário de teste 2: Buscar entidade inexistente
 
@@ -416,7 +419,10 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Nome: cyberpunk|Informar entidade não encontrada|Lista de entidades vazia sem nenhum tipo de mensagem de aviso|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/52272818-a192-43db-8d68-4fdb6bd25c68)
 
 ### E9 - Atualizar Entidade
 
@@ -448,7 +454,10 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|Entidade: Augusuts arm juices incorporated<br>Rua: refeitorio<br>Número: 456|Confirmar atualização|Atualização confirmada|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/053c7aee-4c80-44c4-97d1-a1507589ed6d)
 
 #### Cenário de teste 2: Atualizar com dados inválidos
 
@@ -456,5 +465,18 @@ Este documento apresenta o relatório de testes do Sistema de Judocas. O objetiv
 
 | Entrada | Resultado Esperado | Resultado Obtido |
 |---------|-------------------|-------------------|
-|         |                   |                   |
+|CNPJ: a<br>Telefone 1: b<br>Telefone 2: c<br>Número: d<br>CEP: e|Informar dados inválidos|Atualização confirmada|
 
+**Evidência:**
+![image](https://github.com/user-attachments/assets/c11527b5-836f-4e50-86e0-59fe63c4dbf0)
+
+#### Cenário de teste 3: Inserir dados insuficientes
+
+**Descrição:** Inserir dados insuficientes ao adicionar uma entidade
+
+| Entrada | Resultado Esperado | Resultado Obtido |
+|---------|-------------------|-------------------|
+|CNPJ: <br>Telefone 1: <br>Telefone 2: <br>Rua: <br>Número: <br>Bairro: <br>Cidade: <br>Estado: <br>CEP: |Informar dados obrigatórios insuficientes|Atualização confirmada|
+
+**Evidência:**
+![image](https://github.com/user-attachments/assets/ee522af1-d494-4c31-875a-d2be16c404e9)
